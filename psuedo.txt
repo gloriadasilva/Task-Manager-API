@@ -1,0 +1,49 @@
+// task manager app
+// features
+- users can view all task
+
+- users can create task
+
+- user can update task
+
+- user can delete task
+
+- set up database
+
+  - create a collection in atlas cluster
+  - get credentials
+  - create dot env
+    - install dot env
+    - store credentials in mongourll
+  - create gitignore to ignore it
+
+  - create a db folder
+    - create a file
+      - import mongoose
+      - creste a function that accepts a URL args
+      - return mongoose.connect(url)
+
+  - import the connection function in app.js
+  - import dotenv/config
+    - ensure server only runs once it is connected
+      - create a function
+        - 
+    
+- set up databse strcture
+  - create a model folder
+  - create a database file
+    - create a schema i.e., the structure, and the required props
+    - create the model by using the instance
+    - 
+
+- Set up the frontend
+  - have form that accepts task data from user
+  - use axios url
+  - once submit button is clicked it triggers an event
+  - Event is handled in js
+    - get the button by query and add event listener
+    - get the value of the submitted data via query
+    - use the query to send request to the create API Via axios
+    - get the response of the request
+    - get the display section on html by query
+    - use innerhtml to set it.
